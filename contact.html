@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="uk">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="shortcut icon" href="./assets/img/favicon.ico">
+		<meta name="description" content="Contact Dentacare to book a dental appointment, ask about our services or learn more about our treatment options.">
+		<title>contact</title>
+		<meta name="robots" content="noindex, nofollow">
+		<link rel="canonical" href="https://your-dentacare-domain.netlify.app/contact.html">
+		<meta property="og:type" content="website">
+		<meta property="og:site_name" content="Dentacare">
+		<meta property="og:title" content="contact">
+		<meta property="og:description" content="Contact Dentacare to book a dental appointment, ask about our services or learn more about our treatment options.">
+		<meta property="og:url" content="https://your-dentacare-domain.netlify.app/contact.html">
+		<meta property="og:image" content="https://your-dentacare-domain.netlify.app/assets/img/og-image.jpg">
+		<meta name="twitter:card" content="summary_large_image">
+		<script type="module" crossorigin="" src="./js/contact.min.js?v=1797222572049"></script>
+		<link rel="modulepreload" crossorigin="" href="./js/common.min.js?v=1797222572049">
+		<link rel="modulepreload" crossorigin="" href="./js/main.min.js?v=1797222572049">
+		<link rel="modulepreload" crossorigin="" href="./js/callback.min.js?v=1797222572049">
+		<link rel="stylesheet" crossorigin="" href="./css/main.min.css?v=1797222572049">
+		<link rel="stylesheet" crossorigin="" href="./css/callback.min.css?v=1797222572049">
+		<link rel="stylesheet" crossorigin="" href="./css/contact.min.css?v=1797222572049">
+		<link rel="stylesheet" crossorigin="" href="./css/locationmap.min.css?v=1797222572049">
+		<link rel="stylesheet" crossorigin="" href="./css/title.min.css?v=1797222572049">
+	</head>
+	<body>
+		<a href="#main" class="skip-link">Перейти до вмісту</a>
+		<div class="wrapper">
+			<!-- <include src="@components/custom/tagline/tagline.html"></include> -->
+			<header data-fls-header="" class="header">
+				<div class="header__container">
+					<a href="index.html" class="header__link-logo">
+						<img class="header__logo" src="./assets/img/hero/dentacare-logo.svg" alt="Company logo">
+					</a>
+					<div class="header__menu menu">
+						<button type="button" data-fls-menu="" aria-label="Меню" class="menu__icon icon-menu">
+							<span></span>
+						</button>
+						<nav class="menu__body">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="/about.html" class="menu__link">About us</a>
+								</li>
+								<li class="menu__item">
+									<a href="/team.html" class="menu__link">Team</a>
+								</li>
+								<li class="menu__item">
+									<a href="/services.html" class="menu__link">Services</a>
+								</li>
+								<li class="menu__item">
+									<a href="/pricing.html" class="menu__link">Pricing</a>
+								</li>
+								<li class="menu__item">
+									<a href="/contact.html" class="menu__link">Contact</a>
+								</li>
+							</ul>
+							<div class="header__actions-mobile"></div>
+						</nav>
+					</div>
+					<!--
+<fetch url="@components/layout/menu/menu.json">
+<each loop='item in response'>
+</each>
+</fetch>
+-->
+					<div data-fls-dynamic=".header__actions-mobile, 768" class="header__actions">
+						<a href="tel:+1555010188" class="header__phone">
+							<span class="header__icon --icon-phone" aria-hidden="true"></span>
+							+1
+        555 010 188
+						</a>
+						<button data-fls-popup-link="callback" data-fls-button="" type="button" class="header__button button button--small">Request a call</button>
+					</div>
+				</div>
+			</header>
+			<main id="main" tabindex="-1" class="page">
+				<section data-fls-contact="" class="contact">
+					<div class="contact__container">
+						<div class="contact__layout">
+							<div class="contact__intro">
+								<h1 data-fls-title="" class="contact__title title">
+									Write
+									<span>to us</span>
+								</h1>
+								<ul class="contact__info">
+									<li class="contact__item">
+										<span class="contact__icon --icon-location" aria-hidden="true"></span>
+										<address class="contact__value">123 Example Street, New York, NY 10001</address>
+									</li>
+									<li class="contact__item">
+										<span class="contact__icon --icon-phone" aria-hidden="true"></span>
+										<a href="tel:+15550100188" class="contact__value contact__value--link">+1 555 010 188</a>
+									</li>
+									<li class="contact__item">
+										<span class="contact__icon --icon-Mail" aria-hidden="true"></span>
+										<a href="mailto:reception@example.com" class="contact__value contact__value--link">reception@example.com</a>
+									</li>
+									<li class="contact__item">
+										<span class="contact__icon --icon-clock" aria-hidden="true"></span>
+										<div class="contact__hours">
+											<p>
+												Monday - Friday
+												<b>08:00 - 20:00</b>
+											</p>
+											<p>
+												Saturday
+												<b>09:00 - 15:00</b>
+											</p>
+										</div>
+									</li>
+								</ul>
+								<div class="contact__links">
+									<a href="https://www.google.com/maps/search/?api=1&query=123+Example+Street+New+York" target="_blank" rel="noopener noreferrer" aria-label="Google Maps (opens in a new tab)" class="contact__link">
+										Google Maps
+										<span class="contact__link-icon --icon-arrow-right" aria-hidden="true"></span>
+									</a>
+									<a href="https://www.google.com/maps/dir/?api=1&destination=123+Example+Street+New+York" target="_blank" rel="noopener noreferrer" aria-label="How do I get there? (opens in a new tab)" class="contact__link">
+										How do I get there?
+										<span class="contact__link-icon --icon-arrow-right" aria-hidden="true"></span>
+									</a>
+								</div>
+							</div>
+							<form data-fls-form="dev" data-fls-form-popup="callback-thanks" class="contact__form">
+								<span class="contact__brand" aria-hidden="true">
+									denta
+									<span>care</span>
+								</span>
+								<div class="contact__grid">
+									<div class="contact__field">
+										<label for="contact-name" class="contact__label">Name</label>
+										<input id="contact-name" data-fls-input-autoheight="" data-fls-form-errtext="Please enter your name" required autocomplete="given-name" type="text" name="form[name]" class="contact__input">
+									</div>
+									<div class="contact__field">
+										<label for="contact-lastname" class="contact__label">Last name</label>
+										<input id="contact-lastname" data-fls-form-errtext="Please enter your last name" required autocomplete="family-name" type="text" name="form[lastname]" class="contact__input">
+									</div>
+									<div class="contact__field">
+										<label for="contact-email" class="contact__label">Email address</label>
+										<input id="contact-email" data-fls-form-errtext="Please enter a valid email" required autocomplete="email" type="email" name="form[email]" class="contact__input">
+									</div>
+									<div class="contact__field">
+										<label for="contact-phone" class="contact__label">Phone number</label>
+										<input id="contact-phone" autocomplete="tel" inputmode="tel" type="tel" name="form[phone]" value="+1" class="contact__input">
+									</div>
+									<div class="contact__field contact__field--wide">
+										<label for="contact-message" class="contact__label">Message</label>
+										<textarea id="contact-message" data-fls-form-errtext="Please write your message" required name="form[message]" class="contact__input contact__input--area"></textarea>
+									</div>
+									<div class="contact__field contact__field--wide">
+										<div class="contact__file">
+											<span class="contact__file-icon --icon-attach" aria-hidden="true"></span>
+											<input type="file" name="form[file]" accept=".pdf,.jpg,.jpeg,.png" aria-label="Attach a file (optional)" class="contact__file-input">
+										</div>
+									</div>
+									<div class="contact__field contact__field--wide">
+										<label class="contact__consent">
+											<input data-fls-form-errtext="Please accept the Privacy Policy" required type="checkbox" name="form[consent]" class="contact__consent-input">
+											<span>
+												By sending the message, I accept
+												<a href="#">the Privacy Policy</a>
+											</span>
+										</label>
+									</div>
+								</div>
+								<button type="submit" data-fls-button="" disabled class="contact__submit button">Send a message</button>
+							</form>
+						</div>
+					</div>
+				</section>
+				<section data-fls-locationmap="" class="locationmap">
+					<div class="locationmap__container">
+						<h2 data-fls-title="" class="locationmap__title title">
+							Your dentist
+							<br>
+							is
+							<span>closer than you think</span>
+						</h2>
+						<p class="locationmap__text">
+							Our clinic is in a convenient location, easy to reach both by car and by
+      public transport, such as the metro.
+						</p>
+						<a href="https://www.google.com/maps/search/?api=1&query=123+Example+Street+New+York" target="_blank" rel="noopener noreferrer" aria-label="See how to get to us (opens in a new tab)" class="locationmap__link">
+							See how to get to us
+							<span class="--icon-arrow-right" aria-hidden="true"></span>
+						</a>
+						<div class="locationmap__map">
+							<iframe class="locationmap__frame" src="https://www.google.com/maps?q=123+Example+Street,+New+York&amp;output=embed" title="Map showing the clinic location" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+						</div>
+					</div>
+				</section>
+			</main>
+			<footer id="contact" data-fls-footer="" class="footer">
+				<div class="footer__main">
+					<div class="footer__container">
+						<a href="#wrapper" data-fls-totop="" class="to-top button-footer__up --icon-arrow-down" aria-label="to top"></a>
+						<div class="footer__top">
+							<a href="index.html" class="footer__logo" aria-label="Dentacare, home">
+								<img class="header__logo" src="./assets/img/hero/dentacare-logo.svg" alt="Company logo">
+							</a>
+							<p class="footer__tagline">A foundation of health and confidence for years</p>
+						</div>
+						<div class="footer__grid">
+							<div class="footer__col">
+								<div data-fls-address="" class="address">
+									<h2 class="footer__heading">Address details</h2>
+									<ul class="footer__list">
+										<li class="footer__item">Dentacare</li>
+										<li class="footer__item footer__item--icon">
+											<span class="footer__icon --icon-location" aria-hidden="true"></span>
+											123 Example Street, New York, NY 10001
+										</li>
+										<li class="footer__item footer__item--icon">
+											<span class="footer__icon --icon-phone" aria-hidden="true"></span>
+											<a href="tel:+15550100188" class="footer__link">+1 555 010 188</a>
+										</li>
+										<li class="footer__item footer__item--icon">
+											<span class="footer__icon --icon-Mail" aria-hidden="true"></span>
+											<a href="mailto:reception@example.com" class="footer__link">reception@example.com</a>
+										</li>
+									</ul>
+								</div>
+							</div>
+							<div data-fls-spollers="420" class="footer__col">
+								<details class="footer__item">
+									<summary>
+										<h3 class="footer__heading">About the clinic</h3>
+									</summary>
+									<ul class="footer__list">
+										<li class="footer__item">
+											<a href="/about.html" class="footer__link">About us</a>
+										</li>
+										<li class="footer__item">
+											<a href="/team.html" class="footer__link">Team</a>
+										</li>
+										<li class="footer__item">
+											<a href="/services.html" class="footer__link">Services</a>
+										</li>
+										<li class="footer__item">
+											<a href="/pricing.html" class="footer__link">Pricing</a>
+										</li>
+										<!--
+<li class="footer__item">
+<a href="#" class="footer__link">Appointment reminders</a>
+</li>
+-->
+									</ul>
+								</details>
+							</div>
+							<div data-fls-spollers="420" class="footer__col">
+								<details class="footer__item">
+									<summary>
+										<h3 class="footer__heading">More</h3>
+									</summary>
+									<ul class="footer__list">
+										<li class="footer__item">
+											<a href="/work.html" class="footer__link">Work with us</a>
+										</li>
+										<li class="footer__item">
+											<a href="#" class="footer__link">Referral programme</a>
+										</li>
+										<li class="footer__item">
+											<a href="#" class="footer__link">Clinic regulations</a>
+										</li>
+										<li class="footer__item">
+											<a href="/blog.html" class="footer__link">Knowledge hub</a>
+										</li>
+									</ul>
+								</details>
+							</div>
+							<div class="footer__col">
+								<h3 class="footer__heading">Follow us</h3>
+								<button type="button" data-fls-button="" data-fls-popup-link="callback" class="footer__button button button--small">Contact us</button>
+								<div class="footer__socials">
+									<a href="#" class="footer__social --icon-Facebook" aria-label="Facebook"></a>
+									<a href="#" class="footer__social --icon-Instagram" aria-label="Instagram"></a>
+									<a href="#" class="footer__social --icon-TikTok" aria-label="TikTok"></a>
+								</div>
+							</div>
+						</div>
+						<div class="footer__bottom">
+							<span>© 2026 Dentacare</span>
+							<a href="#" class="footer__link">Privacy Policy</a>
+						</div>
+					</div>
+				</div>
+				<div class="footer__legal">
+					<div class="footer__container">
+						<p>
+							Dentacare is a fictional dental clinic created as a web design and
+        development portfolio project. All names, contact details, addresses and
+        certificates are for demonstration purposes only.
+						</p>
+						<p>
+							All rights reserved by Dentacare Ltd., 123 Example Street, New York, NY
+        10001.
+						</p>
+					</div>
+				</div>
+			</footer>
+		</div>
+		<!-- Форма заявки -->
+		<div data-fls-popup="callback" aria-hidden="true" class="popup callback">
+			<div data-fls-popup-wrapper="" class="popup__wrapper">
+				<div data-fls-popup-body="" class="popup__body callback__body">
+					<button data-fls-popup-close="" type="button" aria-label="Close" class="callback__close">
+						<span class="--icon-close" aria-hidden="true"></span>
+					</button>
+					<div data-fls-popup-content="" class="popup__text">
+						<h2 class="callback__title">Request a call</h2>
+						<p class="callback__text">
+							Leave your details and we will call you back within 15 minutes during
+          opening hours.
+						</p>
+						<form data-fls-form="dev" data-fls-form-popup="callback-thanks" class="callback__form">
+							<div class="callback__field">
+								<label for="callback-name" class="callback__label">Your name</label>
+								<input id="callback-name" data-fls-form-errtext="Please enter your name" required autocomplete="name" type="text" name="form[name]" placeholder="John Smith" class="callback__input">
+							</div>
+							<div class="callback__field">
+								<label for="callback-phone" class="callback__label">Phone number</label>
+								<input id="callback-phone" data-fls-form-errtext="Please enter your phone number" required autocomplete="tel" inputmode="tel" type="tel" name="form[phone]" placeholder="+1 555 010 188" class="callback__input">
+							</div>
+							<button type="submit" data-fls-button="" class="callback__submit button">Request a call</button>
+							<p class="callback__note">
+								By sending the form you agree to our
+								<a href="#">Privacy Policy</a>
+								.
+							</p>
+						</form>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- Попап до конкретного лікаря -->
+		<div data-fls-popup="doctor-callback" aria-hidden="true" class="popup callback callback--doctor">
+			<div data-fls-popup-wrapper="" class="popup__wrapper">
+				<div data-fls-popup-body="" class="popup__body callback__body">
+					<div class="callback__top">
+						<span class="callback__brand" aria-hidden="true">
+							denta
+							<span>care</span>
+						</span>
+						<button data-fls-popup-close="" type="button" aria-label="Close" class="callback__close">
+							<span class="--icon-close" aria-hidden="true"></span>
+						</button>
+					</div>
+					<div data-fls-popup-content="" class="popup__text">
+						<h2 class="callback__title">Request a call</h2>
+						<p class="callback__doctor-badge" data-callback-doctor="" hidden></p>
+						<form data-fls-form="dev" data-fls-form-popup="callback-thanks" class="callback__form">
+							<!-- Приховане поле, щоб ім'я лікаря пішло разом із формою -->
+							<input type="hidden" name="form[doctor]" data-callback-doctor-input="">
+							<div class="callback__field">
+								<label for="doctor-callback-phone" class="callback__legend">Phone number</label>
+								<input id="doctor-callback-phone" required autocomplete="tel" inputmode="tel" type="tel" name="form[phone]" value="+1" class="callback__phone">
+							</div>
+							<fieldset class="callback__field">
+								<legend class="callback__legend">Preferred date</legend>
+								<div class="callback__dates"></div>
+							</fieldset>
+							<div class="callback__field">
+								<label for="doctor-callback-time" class="callback__legend">Preferred time</label>
+								<select id="doctor-callback-time" name="form[time]" class="callback__select"></select>
+							</div>
+							<label class="callback__consent">
+								<input required type="checkbox" name="form[consent]" class="callback__consent-input">
+								<span>
+									I consent to being contacted by phone to arrange a visit. I have
+              read
+									<a href="#">the privacy policy</a>
+									.
+								</span>
+							</label>
+							<button type="submit" data-fls-button="" disabled class="callback__submit button">Request a call</button>
+						</form>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- Подяка -->
+		<div data-fls-popup="callback-thanks" data-fls-callback="" aria-hidden="true" class="popup callback">
+			<div data-fls-popup-wrapper="" class="popup__wrapper">
+				<div data-fls-popup-body="" class="popup__body callback__body">
+					<button data-fls-popup-close="" type="button" aria-label="Close" class="callback__close">
+						<span class="--icon-close" aria-hidden="true"></span>
+					</button>
+					<div data-fls-popup-content="" class="popup__text callback__done">
+						<span class="callback__done-icon --icon-check" aria-hidden="true"></span>
+						<h2 class="callback__title">Thank you!</h2>
+						<p class="callback__text">We have received your request and will call you back soon.</p>
+						<button type="button" data-fls-popup-close="" data-fls-button="" class="callback__submit button">Close</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</body>
+</html>

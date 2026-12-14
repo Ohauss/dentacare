@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" focusable="false">
+  <path fill="#fff" transform="translate(60 20) scale(.6) translate(-60 -25)" d="M60 31C56 26 46 25 41 31C36 37 38 45 41 52C44 59 44 68 46 76C47 81 54 81 55 76C56 70 57 64 60 64C63 64 64 70 65 76C66 81 73 81 74 76C76 68 76 59 79 52C82 45 84 37 79 31C74 25 64 26 60 31Z"/>
+  <text x="60" y="88" fill="#fff" font-family="Inter, sans-serif" font-size="17" font-weight="700" letter-spacing="-0.4" text-anchor="middle">dentacare</text>
+</svg>
